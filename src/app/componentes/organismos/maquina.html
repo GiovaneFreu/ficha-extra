@@ -1,0 +1,47 @@
+@if (jogo(); as jogo) {
+  <section class="maquina" aria-label="Jogos em destaque">
+    <div class="letreiro" aria-live="polite">
+      <h2>
+        <a [routerLink]="['/jogos', jogo.slug]">{{ jogo.titulo }}</a>
+      </h2>
+    </div>
+
+    <div class="gabinete">
+      <div class="lado chamada">
+        <p>{{ jogo.chamada }}</p>
+      </div>
+
+      <div class="tela">
+        @for (atual of [jogo]; track atual.slug) {
+          <app-capa [slug]="atual.slug" animate.enter="ligando" />
+        }
+      </div>
+
+      <div class="lado compra">
+        <p>{{ jogo.genero }} para {{ jogo.plataformas | lista | lowercase }}</p>
+        <div class="valores">
+          <app-preco [jogo]="jogo" />
+          @if (jogo | desconto; as desconto) {
+            <app-etiqueta tipo="promocao">{{ desconto }}</app-etiqueta>
+          }
+        </div>
+        <app-botao-sacola [jogo]="jogo" />
+      </div>
+    </div>
+
+    <div class="painel">
+      <div class="controles" role="group" aria-label="Trocar o jogo em destaque">
+        <button type="button" (click)="trocar(-1)">
+          <span class="tecla" aria-hidden="true"></span>
+          Anterior
+        </button>
+        <div class="alavanca" [class]="alavanca()" aria-hidden="true"><i></i></div>
+        <button type="button" (click)="trocar(1)">
+          <span class="tecla" aria-hidden="true"></span>
+          Próximo
+        </button>
+      </div>
+      <p class="posicao">Jogo {{ numero() }} de {{ jogos().length }}</p>
+    </div>
+  </section>
+}

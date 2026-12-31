@@ -1,0 +1,129 @@
+[
+  {
+    "slug": "noite-de-sanfona",
+    "titulo": "Noite de Sanfona",
+    "genero": "Ritmo",
+    "chamada": "Puxe o fole no tempo certo e não deixe a fogueira apagar.",
+    "descricao": "O arraial começou e o sanfoneiro não apareceu. Você assume a sanfona e segura a festa até o sol nascer, música por música. Acertar o tempo alimenta a fogueira; errar demais esfria a pista.",
+    "comoJoga": [
+      "Uma mão no teclado, outra nos baixos",
+      "Vinte músicas originais, do xote ao arrasta-pé",
+      "Modo para duas pessoas dividirem a mesma sanfona"
+    ],
+    "plataformas": ["Computador", "Console"],
+    "jogadores": 2,
+    "preco": 4490,
+    "destaque": true
+  },
+  {
+    "slug": "ultimo-bonde",
+    "titulo": "Último Bonde",
+    "genero": "Suspense",
+    "chamada": "O bonde das onze e meia parou de circular em 1954. Ele acabou de chegar.",
+    "descricao": "Uma viagem noturna em que cada parada fica em um ano diferente. Converse com os passageiros, descubra quem desceu no ponto errado e chegue ao fim da linha antes do amanhecer.",
+    "comoJoga": [
+      "Exploração em primeira pessoa, sem combate",
+      "Doze passageiros, cada um com a própria história",
+      "O final muda conforme quem você deixa descer"
+    ],
+    "plataformas": ["Computador", "Console"],
+    "jogadores": 1,
+    "preco": 6990,
+    "precoPromocional": 5243,
+    "destaque": true
+  },
+  {
+    "slug": "serra-abaixo",
+    "titulo": "Serra Abaixo",
+    "genero": "Corrida",
+    "chamada": "Quatro rolimãs, uma tábua e nenhum freio.",
+    "descricao": "Monte o carrinho com o que achar na garagem e desça a serra tentando chegar inteiro lá embaixo. Tábua mais larga segura a curva, rolimã menor ganha a reta, e tudo faz barulho.",
+    "comoJoga": [
+      "Seis descidas, da ladeira do bairro à estrada da serra",
+      "Oficina para montar e batizar o carrinho",
+      "Corridas para até quatro pessoas na mesma tela"
+    ],
+    "plataformas": ["Computador", "Console", "Celular"],
+    "jogadores": 4,
+    "preco": 5990,
+    "precoPromocional": 3594,
+    "destaque": true
+  },
+  {
+    "slug": "inspetora-capivara",
+    "titulo": "Inspetora Capivara",
+    "genero": "Investigação",
+    "chamada": "Sumiu um pedalinho do parque. Ninguém viu nada, e todo mundo está molhado.",
+    "descricao": "A inspetora mais calma da cidade assume cinco casos em um parque à beira do lago. Junte pistas, compare pegadas e interrogue quero-queros que nunca respondem direito.",
+    "comoJoga": [
+      "Cinco casos independentes, de uns quarenta minutos cada",
+      "Caderno de pistas que você mesmo organiza",
+      "Dá para acusar o culpado errado e seguir em frente"
+    ],
+    "plataformas": ["Computador", "Celular"],
+    "jogadores": 1,
+    "preco": 4990,
+    "destaque": true
+  },
+  {
+    "slug": "golzinho",
+    "titulo": "Golzinho",
+    "genero": "Esporte",
+    "chamada": "Dois chinelos, uma bola e a rua inteira.",
+    "descricao": "Partidas de três minutos no asfalto, sem juiz e sem lateral. A bola bate no portão, o vizinho reclama e o jogo só para quando alguém grita que vem carro.",
+    "comoJoga": [
+      "Dois contra dois, com um botão para passar e outro para chutar",
+      "Ruas com ladeira, poça e poste no meio do campo",
+      "Quem perde sai, como manda a regra"
+    ],
+    "plataformas": ["Computador", "Console", "Celular"],
+    "jogadores": 4,
+    "preco": 3990
+  },
+  {
+    "slug": "ceu-de-pipa",
+    "titulo": "Céu de Pipa",
+    "genero": "Arcade",
+    "chamada": "Segure a linha, leia o vento e fique no alto até anoitecer.",
+    "descricao": "Uma tarde de vento em cima da laje. Dê linha para subir, recolha para fazer curva e desvie das outras pipas. Cada partida dura até a primeira queda ou até o sol se pôr.",
+    "comoJoga": [
+      "Um controle só: dar linha ou recolher",
+      "O vento muda de bairro para bairro",
+      "Oficina com papel, vareta e rabiola"
+    ],
+    "plataformas": ["Celular"],
+    "jogadores": 1,
+    "preco": 2490,
+    "precoPromocional": 1245
+  },
+  {
+    "slug": "formigueiro",
+    "titulo": "Formigueiro",
+    "genero": "Estratégia",
+    "chamada": "Cave, estoque comida e torça para não chover.",
+    "descricao": "Você administra um formigueiro embaixo de um quintal comum. Escolha onde abrir cada câmara, separe quem cava de quem busca folha e prepare tudo antes da temporada de chuva.",
+    "comoJoga": [
+      "O formigueiro cresce em corte, como em um aquário",
+      "Quatro estações, cada uma com um problema novo",
+      "Dá para pausar e planejar a qualquer momento"
+    ],
+    "plataformas": ["Computador"],
+    "jogadores": 1,
+    "preco": 5490
+  },
+  {
+    "slug": "orbita-baixa",
+    "titulo": "Órbita Baixa",
+    "genero": "Simulação",
+    "chamada": "Alguém precisa recolher o lixo espacial. Hoje é o seu turno.",
+    "descricao": "Pilote um satélite de limpeza e capture peças soltas antes que elas batam em alguma coisa importante. O combustível é pouco, a Terra está logo ali e nada para onde você mandou parar.",
+    "comoJoga": [
+      "Física de órbita simplificada, com ajuda opcional",
+      "Trinta contratos, do parafuso ao foguete inteiro",
+      "Melhore o braço, os painéis e o tanque entre os turnos"
+    ],
+    "plataformas": ["Computador", "Console"],
+    "jogadores": 1,
+    "preco": 8990
+  }
+]

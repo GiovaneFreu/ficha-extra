@@ -1,0 +1,58 @@
+<section id="catalogo" class="area" aria-labelledby="titulo-catalogo">
+  <h2 id="titulo-catalogo">{{ promocao() ? 'Jogos em promoção' : 'Todos os jogos' }}</h2>
+
+  <div class="filtros">
+    <div class="grupo" role="group" aria-label="Filtrar os jogos">
+      <button
+        type="button"
+        [attr.aria-pressed]="!plataforma()"
+        (click)="filtrar({ plataforma: null })"
+      >
+        Todas as plataformas
+      </button>
+      @for (item of jogos.plataformas; track item) {
+        <button
+          type="button"
+          [attr.aria-pressed]="plataforma() === item"
+          (click)="filtrar({ plataforma: item })"
+        >
+          {{ item }}
+        </button>
+      }
+    </div>
+    <label class="caixa">
+      <input
+        type="checkbox"
+        [checked]="promocao()"
+        (change)="filtrar({ promocao: promocao() ? null : 'sim' })"
+      />
+      Só promoções
+    </label>
+    <label>
+      Ordenar por
+      <select #ordenar [value]="ordem() ?? ''" (change)="filtrar({ ordem: ordenar.value || null })">
+        <option value="">Destaques primeiro</option>
+        <option value="menor-preco">Menor preço</option>
+        <option value="maior-preco">Maior preço</option>
+        <option value="nome">Nome</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="so-leitor" role="status">
+    {{ lista().length }} {{ lista().length === 1 ? 'jogo' : 'jogos' }}
+  </p>
+
+  <div class="grade">
+    @for (jogo of lista(); track jogo.slug) {
+      <app-card-jogo [jogo]="jogo" />
+    } @empty {
+      <div class="vazio">
+        <p>Nenhum jogo combina com esses filtros.</p>
+        <button type="button" class="botao" (click)="filtrar({ plataforma: null, promocao: null })">
+          Mostrar todos os jogos
+        </button>
+      </div>
+    }
+  </div>
+</section>

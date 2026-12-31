@@ -1,0 +1,63 @@
+@switch (jogos.estado()) {
+  @case ('carregando') {
+    <p class="area aviso" role="status">Carregando a sacola…</p>
+  }
+  @case ('erro') {
+    <app-erro-carga />
+  }
+  @case ('pronto') {
+    <div class="area pagina">
+      <h1>Sacola</h1>
+
+      @if (concluido()) {
+        <div role="status">
+          <p>
+            Pedido de teste concluído. Nada foi cobrado, porque os jogos desta loja são inventados.
+          </p>
+        </div>
+        <a class="botao" routerLink="/">Voltar para a loja</a>
+      } @else if (!sacola.quantidade()) {
+        <p>A sacola está vazia. Escolha um jogo na loja para começar.</p>
+        <a class="botao" routerLink="/" fragment="catalogo">Ver os jogos</a>
+      } @else {
+        <div class="colunas">
+          <ul>
+            @for (jogo of sacola.itens(); track jogo.slug) {
+              <li>
+                <app-capa [slug]="jogo.slug" />
+                <div>
+                  <h2>
+                    <a [routerLink]="['/jogos', jogo.slug]">{{ jogo.titulo }}</a>
+                  </h2>
+                  <app-preco [jogo]="jogo" />
+                  <button type="button" class="tirar" (click)="sacola.remover(jogo.slug)">
+                    Tirar da sacola<span class="so-leitor">: {{ jogo.titulo }}</span>
+                  </button>
+                </div>
+              </li>
+            }
+          </ul>
+
+          <aside aria-label="Resumo do pedido">
+            <dl>
+              @if (sacola.economia()) {
+                <div>
+                  <dt>Desconto</dt>
+                  <dd>-{{ sacola.economia() | reais }}</dd>
+                </div>
+              }
+              <div class="total">
+                <dt>Total</dt>
+                <dd>{{ sacola.total() | reais }}</dd>
+              </div>
+            </dl>
+            <button type="button" class="botao" (click)="finalizar()">
+              Finalizar pedido de teste
+            </button>
+            <p>Esta loja é uma demonstração. Nada será cobrado.</p>
+          </aside>
+        </div>
+      }
+    </div>
+  }
+}

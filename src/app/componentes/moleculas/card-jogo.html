@@ -1,0 +1,14 @@
+<article>
+  <div class="cartaz">
+    <app-capa [slug]="jogo().slug" />
+    @if (jogo() | desconto; as desconto) {
+      <app-etiqueta tipo="promocao">{{ desconto }}</app-etiqueta>
+    }
+  </div>
+  <h3>
+    <a [routerLink]="['/jogos', jogo().slug]">{{ jogo().titulo }}</a>
+  </h3>
+  <p>{{ jogo().genero }} para {{ jogo().plataformas | lista | lowercase }}</p>
+  <app-preco [jogo]="jogo()" />
+  <app-botao-sacola [jogo]="jogo()" />
+</article>

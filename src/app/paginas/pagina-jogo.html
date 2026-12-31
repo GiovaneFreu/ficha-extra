@@ -1,0 +1,57 @@
+@if (jogo(); as jogo) {
+  <article>
+    <div class="parede">
+      <div class="area topo">
+        <app-capa [slug]="jogo.slug" />
+        <div class="resumo">
+          <h1>{{ jogo.titulo }}</h1>
+          <p class="chamada">{{ jogo.chamada }}</p>
+          <div class="valores">
+            <app-preco [jogo]="jogo" />
+            @if (jogo | desconto; as desconto) {
+              <app-etiqueta tipo="promocao">{{ desconto }}</app-etiqueta>
+            }
+          </div>
+          <app-botao-sacola [jogo]="jogo" />
+        </div>
+      </div>
+    </div>
+
+    <div class="area detalhes">
+      <div class="texto">
+        <h2>Sobre o jogo</h2>
+        <p>{{ jogo.descricao }}</p>
+        <ul>
+          @for (item of jogo.comoJoga; track item) {
+            <li>{{ item }}</li>
+          }
+        </ul>
+      </div>
+      <dl>
+        <div>
+          <dt>Gênero</dt>
+          <dd>{{ jogo.genero }}</dd>
+        </div>
+        <div>
+          <dt>Plataformas</dt>
+          <dd>{{ jogo.plataformas | lista }}</dd>
+        </div>
+        <div>
+          <dt>Jogadores</dt>
+          <dd>{{ jogo.jogadores === 1 ? '1 pessoa' : 'Até ' + jogo.jogadores + ' pessoas' }}</dd>
+        </div>
+      </dl>
+    </div>
+  </article>
+
+  <section class="area outros" aria-labelledby="titulo-outros">
+    <h2 id="titulo-outros">Outros jogos da loja</h2>
+    <div class="grade">
+      @for (outro of outros(); track outro.slug) {
+        <app-card-jogo [jogo]="outro" />
+      }
+    </div>
+  </section>
+} @else {
+  <app-erro-carga />
+}
