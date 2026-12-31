@@ -1,5 +1,7 @@
 # Ficha Extra
 
+**[Abrir a loja](https://giovanefreu.github.io/ficha-extra/)**
+
 Loja de jogos de demonstração, feita em Angular. A vitrine é uma máquina de fliperama: os botões do painel trocam o jogo em destaque.
 
 Projeto feito para o desafio "Recriando a Interface da PlayStation Store com Angular", do bootcamp Deal Spring Boot e Angular, da [DIO](https://www.dio.me/). Em vez de copiar a loja original, criei nome, visual, jogos e capas próprios. Os jogos são inventados e nada é cobrado.
@@ -51,6 +53,10 @@ src/app/
 1. Acrescente um item em `public/dados/jogos.json`. Os preços são em centavos.
 2. Coloque a capa em `public/capas/<slug>.svg`, na proporção 3 por 4.
 3. Para o jogo aparecer na máquina, inclua `"destaque": true`.
+
+## Publicação
+
+A cada envio para a `main`, o GitHub Actions roda os testes, gera a versão de produção e publica no GitHub Pages. O passo a passo está em `.github/workflows/pages.yml`.
 
 ## Tecnologias
 
